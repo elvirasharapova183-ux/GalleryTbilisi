@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://galleria-tbilisi.netlify.app/sitemap.xml
